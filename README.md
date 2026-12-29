@@ -28,7 +28,7 @@ This script automates most of the steps from the [official Anland: Termux user g
 1. Open Termux and run:
 
    ```bash
-   curl -LO https://raw.githubusercontent.com/asveroid/anland-plasma-termux/main/install-anland-plasma.sh
+   curl -LO https://raw.githubusercontent.com/Mikrocontroler/anland-plasma-termux/main/install-anland-plasma.sh
    chmod +x install-anland-plasma.sh
    ./install-anland-plasma.sh
    ```
