@@ -23,14 +23,14 @@
 set -e
 
 # ==== Package URLs (update here when a new release is available) ====
-URL_ANLAND="https://github.com/lfdevs/anland-termux/releases/download/5.13.3/anland_5.13.3_aarch64.deb"
-URL_KWIN="https://github.com/lfdevs/anland-termux/releases/download/5.13.3/kwin-anland_6.7.4_aarch64.deb"
-URL_XWAYLAND="https://github.com/lfdevs/anland-termux/releases/download/5.13.3/xwayland_24.1.12-2_aarch64.deb"
-URL_LAYERSHELLQT="https://github.com/lfdevs/termux-packages/releases/download/layer-shell-qt_6.7.4-1/layer-shell-qt_6.7.4-1_aarch64.deb"
-URL_MESA="https://github.com/lfdevs/termux-packages/releases/download/freedreno-26.2.0-devel-20260709/mesa_26.2.0-1_aarch64.deb"
-URL_MESA_VULKAN="https://github.com/lfdevs/termux-packages/releases/download/freedreno-26.2.0-devel-20260709/mesa-vulkan-icd-freedreno_26.2.0-1_aarch64.deb"
+URL_ANLAND="https://github.com/lfdevs/anland-termux/releases/download/5.13.4/anland_5.13.3_aarch64.deb"
+URL_KWIN="https://github.com/lfdevs/anland-termux/releases/download/5.13.4/kwin-anland_6.7.5_aarch64.deb"
+URL_XWAYLAND="https://github.com/lfdevs/anland-termux/releases/download/5.13.4/xwayland_24.1.14-90_aarch64.deb"
+URL_LAYERSHELLQT="https://github.com/lfdevs/termux-packages/releases/download/layer-shell-qt_6.7.5-1/layer-shell-qt_6.7.5-1_aarch64.deb"
+URL_MESA="https://github.com/lfdevs/termux-packages/releases/download/freedreno-27.0.0-devel-20261129/mesa_27.0.0-devel-20261129-0_aarch64.deb"
+URL_MESA_VULKAN="https://github.com/lfdevs/termux-packages/releases/download/freedreno-27.0.0-devel-20261129/mesa-vulkan-icd-freedreno_27.0.0-devel-20261129-0_aarch64.deb"
 
-ANLAND_VER="5.13.3"
+ANLAND_VER="5.13.4"
 
 WORKDIR="$HOME/anland-install"
 mkdir -p "$WORKDIR"
