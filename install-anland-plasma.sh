@@ -110,7 +110,7 @@ XWAYLAND_DEB="$(basename "$URL_XWAYLAND")"
 KWIN_DEB="$(basename "$URL_KWIN")"
 [ -f "$XWAYLAND_DEB" ] || curl -LO "$URL_XWAYLAND"
 [ -f "$KWIN_DEB" ] || curl -LO "$URL_KWIN"
-pkg reinstall "./${XWAYLAND_DEB}" "./${KWIN_DEB}" -y
+pkg reinstall "./${XWAYLAND_DEB}" "./${KWIN_DEB}" --allow-downgrades -y
 
 echo "=================================================="
 echo " Step 9: LayerShellQt + PipeWire + Freedreno driver"
