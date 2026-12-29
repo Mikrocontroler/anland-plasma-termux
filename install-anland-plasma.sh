@@ -121,14 +121,14 @@ pkg install pipewire -y
 echo "-> Installing LayerShellQt (required for Plasma Wayland on Termux Native):"
 LSQT_DEB="$(basename "$URL_LAYERSHELLQT")"
 [ -f "$LSQT_DEB" ] || curl -LO "$URL_LAYERSHELLQT"
-pkg reinstall "./${LSQT_DEB}" -y
+pkg reinstall "./${LSQT_DEB}" --allow-downgrades -y
 
 echo "-> Installing Freedreno (KGSL) driver:"
 MESA_DEB="$(basename "$URL_MESA")"
 MESA_VK_DEB="$(basename "$URL_MESA_VULKAN")"
 [ -f "$MESA_DEB" ] || curl -LO "$URL_MESA"
 [ -f "$MESA_VK_DEB" ] || curl -LO "$URL_MESA_VULKAN"
-pkg reinstall "./${MESA_DEB}" "./${MESA_VK_DEB}" -y
+pkg reinstall "./${MESA_DEB}" "./${MESA_VK_DEB}" --allow-downgrades -y
 
 echo "=================================================="
 echo " Step 10: Hold/pin packages"
